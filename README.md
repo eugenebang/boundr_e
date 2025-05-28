@@ -1,6 +1,7 @@
 # Official Implementation of BounDr.E in Python
 
 This repository contains the implementation of our paper, *BounDr.E: Predicting Drug-likeness via Biomedical Knowledge Alignment and EM-like One-Class Boundary Optimization*: a novel framework for drug-likeness boundary prediction. Our approach integrates multi-modal alignment between structural and knowledge-based embeddings to enhance the identification of drug-like compounds.
+[[ICLR 2025 MLGenX Workshop](https://openreview.net/forum?id=G2zzdbgKxl), [ICML 2025](https://openreview.net/forum?id=Z9Xugry05b)]
 ### Drug-likeness prediction dataset
 The benchmark data, data splits, and external validation sets are provided in [benchmark](benchmark/) folder.
 
